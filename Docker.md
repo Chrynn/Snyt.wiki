@@ -1,5 +1,7 @@
 ## Configuration
 
+## Volumes
+
 ### PHP image volumes
 
 `./docker/apache:/etc/apache2//sites-enabled`
@@ -7,3 +9,5 @@
 
 `./:/var/www/html`
 - mounting container to root
+
+`./docker/apache`
