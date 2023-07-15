@@ -11,6 +11,7 @@ docker-compse down
 ```
 
 Joining selected container
+> it can be PHP or MYSQL
 ```
 docker exec -it 'container name' bash
 ```
