@@ -22,7 +22,7 @@ docker exec -it 'container name' bash
 ## Version
 
 version of (docker) compose file
-> source: [versoning](https://docs.docker.com/compose/compose-file/compose-versioning/)
+> source: [docker docs](https://docs.docker.com/compose/compose-file/compose-versioning/)
 
 ## Volumes
 
