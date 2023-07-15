@@ -1,6 +1,6 @@
 ## Volumes
 
-- share data between the host (we) and the docker container and ensure data consistency between
+- share data between the host and the docker container and ensure data consistency between
 
 Type of volumes
 - `delegated` - when the host performs changes, the container is in read only mode
