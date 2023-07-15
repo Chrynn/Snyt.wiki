@@ -1,7 +1,7 @@
 # Commands
 
 Starting containers
-> `-d` parameter defining that containers will be stared on the background (you will not see info)
+> `-d` parameter defining that containers will be stared on the background (you will not see detailed info)
 ```
 docker-compose up
 ```
