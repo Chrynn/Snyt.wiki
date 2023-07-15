@@ -2,7 +2,7 @@
 
 Squash Mac
 - `dd` - save to buffer
-- `k` - move up / `p` - move down / arrows
+- arrows / `k` - move up / `p` - move down
 - `p` - paste
 
 Squash Windows
