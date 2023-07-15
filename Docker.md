@@ -43,7 +43,7 @@ version of (docker) compose file
 
 `./:/var/www/html`
 - mounting container to root
-- care of used order
+> care of used order
 
 `./docker/apache/log:/var/log/apache2`
 - mounting apache logs to root
