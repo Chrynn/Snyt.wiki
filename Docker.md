@@ -1,5 +1,8 @@
 ## Volumes
 
+- share data between the host and the docker container and ensure data consistency between both
+- what happens in A(host/container) is represented in B(host/container) and vice versa
+
 Type of volumes
 - `delegated`
 - `cached`
