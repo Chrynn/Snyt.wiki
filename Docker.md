@@ -1,3 +1,20 @@
+# Commands
+
+Starting containers
+```
+docker-compose up
+```
+
+Killing containers
+```
+docker-compse down
+```
+
+Joining selected container
+```
+docker exec -it container bash
+```
+
 # Tags
 
 ## Version
@@ -40,5 +57,3 @@ PHP image volumes
 ## Command
 
 ## Ports
-
-# Commands
