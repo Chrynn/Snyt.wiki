@@ -35,7 +35,7 @@ Type of volumes
 
 > source: [stackoverflow](https://stackoverflow.com/questions/43844639/how-do-i-add-cached-or-delegated-into-a-docker-compose-yml-volumes-list)
 
-PHP image volumes
+usefull PHP image volumes
 
 `./docker/apache:/etc/apache2//sites-enabled`
 - mounting root [virtual host](https://www.techopedia.com/definition/1618/virtual-host-vhost) (vhost) file to container [sites enabled](https://geek-university.com/sites-enabled-directory/) (overwriting)
