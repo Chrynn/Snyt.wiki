@@ -1,6 +1,6 @@
 ## Configuration
 
-PHP image volumes
+### PHP image volumes
 
 `./docker/apache:/etc/apache2//sites-enabled`
 - mounting [virtual host](https://www.techopedia.com/definition/1618/virtual-host-vhost) (vhost) file to [sites enabled](https://geek-university.com/sites-enabled-directory/)
