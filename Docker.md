@@ -33,7 +33,7 @@ Type of volumes
 - `cached` - when docker container performs changes, host is in read only mode
 - `default`
 
-> Source: [stackoverflow](https://stackoverflow.com/questions/43844639/how-do-i-add-cached-or-delegated-into-a-docker-compose-yml-volumes-list)
+> source: [stackoverflow](https://stackoverflow.com/questions/43844639/how-do-i-add-cached-or-delegated-into-a-docker-compose-yml-volumes-list)
 
 PHP image volumes
 
