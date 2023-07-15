@@ -4,9 +4,11 @@
 - what happens in A(host/container) is represented in B(host/container) and vice versa
 
 Type of volumes
-- `delegated`
-- `cached`
+- `delegated` - when the host performs changes, the container is in read only mode
+- `cached` - when docker container performs changes, host is in read only mode
 - `default`
+
+> Source: [stackoverflow](https://stackoverflow.com/questions/43844639/how-do-i-add-cached-or-delegated-into-a-docker-compose-yml-volumes-list)
 
 PHP image volumes
 
