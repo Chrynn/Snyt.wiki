@@ -1,5 +1,3 @@
-## Configuration
-
 ## Volumes
 
 ### PHP image volumes
@@ -10,4 +8,5 @@
 `./:/var/www/html`
 - mounting container to root
 
-`./docker/apache`
+`./docker/apache/log:/var/log/apache2`
+- mounting apache logs to root
