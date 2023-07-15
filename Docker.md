@@ -29,8 +29,8 @@ version of (docker) compose file
 - share data between the host and the docker container and ensure data consistency between
 
 ### Type of volumes
-- `delegated` - when the host performs changes, the container is in read only mode
-- `cached` - when docker container performs changes, host is in read only mode
+- `delegated` when the host performs changes, the container is in read only mode
+- `cached` when docker container performs changes, host is in read only mode
 - `default`
 
 > source: [stackoverflow](https://stackoverflow.com/questions/43844639/how-do-i-add-cached-or-delegated-into-a-docker-compose-yml-volumes-list)
