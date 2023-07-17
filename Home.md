@@ -1,6 +1,8 @@
 
 ### Coding standard
 
-- `nullable types` - use `?` instead of `null`
+- `nullable types` - `?` allowed, `null` disallowed 
+- `ternary operator` - `... ? ... : ...` allowed, `... ?: ...` diasllowed
+- `null coalescing operator` - `??` enabled
 
 ### Process
