@@ -1,1 +1,7 @@
-Welcome to the Snyt wiki!
+
+### Coding standard
+
+`nullable types`
+- use `?` instead of `null`
+
+### Process
