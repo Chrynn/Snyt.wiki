@@ -1,8 +1,15 @@
+## Code process
 
-### Coding standard
+## Coding standard
 
-- `nullable types` - `?` allowed, `null` disallowed 
-- `ternary operator` - `... ? ... : ...` allowed, `... ?: ...` diasllowed
-- `null coalescing operator` - `??` enabled
+#### nullable types
 
-### Process
+- `?` allowed
+- `null` disallowed 
+
+#### ternary operator
+-  `... ? ... : ...` allowed
+-  `... ?: ...` disallowed
+
+#### null coalescing operator
+- `??` allowed
