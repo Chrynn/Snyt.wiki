@@ -1,7 +1,6 @@
 
 ### Coding standard
 
-`nullable types`
-- use `?` instead of `null`
+- `nullable types` - use `?` instead of `null`
 
 ### Process
