@@ -9,7 +9,12 @@ docker-compose up
 
 Killing containers
 ```
-docker-compse down
+docker-compose down
+```
+
+List all contaiers
+```
+docker-compose ps
 ```
 
 Joining selected container
