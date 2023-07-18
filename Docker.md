@@ -11,6 +11,11 @@ Killing containers
 docker-compse down
 ```
 
+Rebuilding containers
+```
+docker-compose up -d --build
+```
+
 Joining selected container
 > you can join php or even mysql container
 ```
