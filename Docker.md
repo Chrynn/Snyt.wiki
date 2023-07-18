@@ -2,6 +2,7 @@
 
 Starting containers
 > `-d` parameter defining that containers will be stared on the background (you will not see detailed info)
+> `--build` parameter definign that containers will be recreated (rebuilded)
 ```
 docker-compose up
 ```
@@ -9,11 +10,6 @@ docker-compose up
 Killing containers
 ```
 docker-compse down
-```
-
-Rebuilding containers
-```
-docker-compose up -d --build
 ```
 
 Joining selected container
