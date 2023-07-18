@@ -2,7 +2,7 @@
 
 Starting containers
 > - `-d` parameter defining that containers will be stared on the background (you will not see detailed info)
-> - `--build` parameter defining that containers will be recreated (rebuilded)
+> - `--build` build images
 ```
 docker-compose up
 ```
