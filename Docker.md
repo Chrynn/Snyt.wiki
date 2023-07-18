@@ -2,7 +2,7 @@
 
 Starting containers
 > - `-d` parameter defining that containers will be stared on the background (you will not see detailed info)
-> - `--build` build images before starting
+> - `--build` build images before starting, `<service_name>` build selected image
 ```
 docker-compose up
 ```
