@@ -6,9 +6,19 @@
 > - branch should start with number of your task and continue with simple description of your task spaced with dashes 
 > - for example `1-my-new-task`
 
+3. fulfill your task, commit it and push it
+
+> commit workflow
+> - name commits as accurately as possible based on what you did
+> - create multiple commits based on what you did (split your work)
+
 2. create Pull request & connect it with Task
-3. ask your supervisor for code review & approve
-4. ask for next task
+3. after a certain fulfillment ask your supervisor for code review & approve
+4. then ask for next task
+
+> task workflow
+> - focus on full finishing tasks
+> - dont ask for next task, if you have some to do
 
 Migrations
 - database changes are written into sql files
