@@ -23,6 +23,9 @@ Joining selected container
 docker exec -it 'container name' bash
 ```
 
+# Shortcuts
+- `-y` = `--yes`, it is used for `Do you want to continue? [Y/n]` message
+
 # Tags
 
 ## Version
