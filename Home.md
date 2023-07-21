@@ -2,6 +2,7 @@
 
 1. create branch from master
 
+> branch naming
 > - branch should start with number of your task and continue with simple description of your task spaced with dashes 
 > - for example `1-my-new-task`
 
