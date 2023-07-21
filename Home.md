@@ -19,6 +19,7 @@
 > task workflow
 > - focus on full finishing tasks
 > - dont ask for next task, if you have some to do
+> - prioritize tasks with given code review or the latest given
 > - if finishing process depends on someone, push him to do it and then finish it
 
 Migration workflow
