@@ -24,6 +24,10 @@ docker exec -it 'container name' bash
 ```
 
 # Shortcuts
+- `&&` = AND, it is used for calling multiple commands
+
+> The important thing to remember with the && operator is that the command after the operator only runs if the command before it is successful
+
 - `-y` = `--yes`, it is used for `Do you want to continue? [Y/n]` message
 
 # Tags
