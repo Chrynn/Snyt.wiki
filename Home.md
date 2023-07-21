@@ -1,6 +1,9 @@
 ## Coding process
 
 1. create branch from master
+
+> branch should start with number of your task and continue with simple description of your task spaced with dashes (for example `1-my-new-task`)
+
 2. create Pull request & connect it with Task
 3. ask your supervisor for code review & approve
 4. ask for next task
