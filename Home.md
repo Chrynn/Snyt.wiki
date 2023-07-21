@@ -21,7 +21,7 @@
 > - dont ask for next task, if you have some to do
 > - if finishing process depends on someone, push him to do it and then finish it
 
-Migrations
+Migration workflow
 - database changes are written into sql files
 - while developing on local branch put the code into local SQL commander
 - note in your Pull request what should be runned after deploy
