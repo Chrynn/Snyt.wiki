@@ -19,6 +19,7 @@
 > task workflow
 > - focus on full finishing tasks
 > - dont ask for next task, if you have some to do
+> - if finishing proces is depending on someone, push him to do it and then finish it
 
 Migrations
 - database changes are written into sql files
