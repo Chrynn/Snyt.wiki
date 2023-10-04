@@ -33,14 +33,14 @@ Migration workflow
 
 ## Coding standard
 
-#### nullable types
+**nullable types**
 
 - `?` allowed
 - `null` disallowed 
 
-#### ternary operator
+**ternary operator**
 -  `... ? ... : ...` allowed
 -  `... ?: ...` disallowed
 
-#### null coalescing operator
+**null coalescing operator**
 - `??` allowed
