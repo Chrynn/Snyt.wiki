@@ -6,6 +6,4 @@
 
 ## Class
 
-- we are using BEM (block element modifier) standard
-
-> [documentation](https://www.vzhurudolu.cz/prirucka/bem)
+- we are using [BEM](https://www.vzhurudolu.cz/prirucka/bem) (block element modifier) standard
