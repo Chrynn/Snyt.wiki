@@ -1,8 +1,6 @@
 ## Icon
 
-- we using `<use>` in `<svg>` tag which clones selected icon
-
-> [documentation](https://www.vzhurudolu.cz/prirucka/svg-use)
+- we using [<use> in <svg>](https://www.vzhurudolu.cz/prirucka/svg-use) tag which clones selected icon
 
 ## Class
 
